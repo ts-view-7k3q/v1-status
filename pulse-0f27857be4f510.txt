@@ -1,3 +1,3 @@
-PROBLEM: price feed old (271.6 min)
-V1 CHECK | MT5 on | feed 271.6 min | log 15214.1 min | alerts off | failover standby | 15:04 UTC
-t=1796310274
+PROBLEM: price feed old (281.6 min)
+V1 CHECK | MT5 on | feed 281.6 min | log 15224.1 min | alerts off | failover standby | 15:14 UTC
+t=1796310874
