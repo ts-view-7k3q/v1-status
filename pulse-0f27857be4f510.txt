@@ -1,2 +1,3 @@
-V1 OK | MT5 on | feed 0.2 min | log 16754.1 min | alerts off | failover standby | 16:44 UTC
-t=1796402675
+PROBLEM: V1 log silent 16764.1 min
+V1 CHECK | MT5 on | feed 0.2 min | log 16764.1 min | alerts on | failover ACTIVE | 16:54 UTC
+t=1796403274
