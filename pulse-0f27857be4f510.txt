@@ -1,2 +1,2 @@
-V1 OK | MT5 on | feed 0.4 min | log 0.1 min | alerts off | failover standby | 15:34 UTC
-t=1796916879
+V1 OK | MT5 on | feed 0.4 min | log 4.2 min | alerts off | failover standby | 15:44 UTC
+t=1796917479
